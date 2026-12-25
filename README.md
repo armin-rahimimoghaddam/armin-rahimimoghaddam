@@ -1,16 +1,18 @@
-## Hi there 👋
+## Hi, I'm Armin!
 
-<!--
-**armin-rahimimoghaddam/armin-rahimimoghaddam** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I studied mechanical engineering at the University of Guilan. I'm mostly interested in control systems, mechatronics and robotics.
 
-Here are some ideas to get you started:
+I like working with electronics and programming alongside mechanical engineering.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+For my bachelor's project, I built a laser communication system using two Arduino boards and Morse code. I'm now working on a new version using a Raspberry Pi and an Arduino. My goal is to make it faster and eventually use it to transfer files.
+
+### What I use
+
+- MATLAB and Simulink
+- C, C++ and Python
+- Arduino and Raspberry Pi
+- SolidWorks
+
+I'll be sharing my engineering projects and their progress here.
+
+[LinkedIn](https://www.linkedin.com/in/armin-rahimimoghaddam)
